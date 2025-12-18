@@ -1,0 +1,134 @@
+/* Custom styles for Jewelry Shop */
+
+/* General styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+}
+
+.bg-gold {
+    background-color: #d4af37;
+}
+
+.text-gold {
+    color: #d4af37;
+}
+
+/* Header styles */
+.navbar-brand {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.8rem;
+}
+
+/* Banner/Carousel styles */
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+/* Product card styles */
+.product-card {
+    transition: all 0.3s ease;
+    height: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card .card-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.product-card .price {
+    font-weight: 700;
+    color: #d4af37;
+    font-size: 1.1rem;
+}
+
+/* Category card styles */
+.category-card {
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.category-card img {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.category-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Product detail page */
+.product-image-main {
+    height: 400px;
+    width: 100%;
+    object-fit: contain;
+    border: 1px solid #eee;
+}
+
+.product-image-thumb {
+    height: 80px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.product-image-thumb.active {
+    border-color: #d4af37;
+}
+
+/* Cart page */
+.cart-item img {
+    height: 100px;
+    object-fit: cover;
+}
+
+/* Admin dashboard */
+.admin-sidebar {
+    min-height: calc(100vh - 56px);
+    background-color: #343a40;
+}
+
+.admin-sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.admin-sidebar .nav-link:hover,
+.admin-sidebar .nav-link.active {
+    color: #fff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 300px;
+    }
+    
+    .product-image-main {
+        height: 300px;
+    }
+} 
